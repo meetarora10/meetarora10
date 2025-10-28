@@ -8,7 +8,10 @@
     <img src="https://komarev.com/ghpvc/?username=meetarora10&label=Profile%20views&color=0e75b6&style=flat" alt="meetarora10" /> </p>
 <br/>
 <img align="right" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<h3 align='left'>About me</h3>
+<p>I am Meet Arora, a passionate software developer with an interest in developing innovative programs. Currently, I’m in my final year of Computer Science and Engineering, with a strong enthusiasm for open-source development. I’m presently interning at Veersa Technologies. My aim is to use my skills to solve real-world problems and make a positive impact. </p>
 
+<br/>
 
 - 🔭 I'm a <b> Full-Stack web developer </b>
 - 🌱 I’m currently learning **DSA**
