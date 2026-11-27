@@ -9,7 +9,7 @@
 <br/>
 <img align="right" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 <h3 align='left'>About me</h3>
-<p>I am Meet Arora, a passionate software developer with an interest in developing innovative programs. Currently, I’m in my final year of Computer Science and Engineering, with a strong enthusiasm for open-source development. I’m presently interning at Veersa Technologies. My aim is to use my skills to solve real-world problems and make a positive impact. </p>
+<p>I am Meet Arora, a passionate software developer with an interest in developing innovative programs. I am a CSE 2026 graduate, with a strong enthusiasm for open-source development. My aim is to use my skills to solve real-world problems and make a positive impact. </p>
 
 <br/>
 
