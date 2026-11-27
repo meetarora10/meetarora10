@@ -4,7 +4,6 @@
 <h3 align="center">A passionate full-stack developer from India</h3>
 
 <p align="left">
-    <img src="https://img.shields.io/github/followers/meetarora10?label=Follow&style=social" />
     <img src="https://komarev.com/ghpvc/?username=meetarora10&label=Profile%20views&color=0e75b6&style=flat" alt="meetarora10" /> </p>
 <br/>
 <img align="right" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
@@ -34,25 +33,13 @@
 
 <h2 align="center">## GSSOC(24) Badges 🪶</h2>
 <div style='display:flex; align-items:center; gap: 10px;' align='center'><a href="https://gssoc.girlscript.tech/leaderboard">
-<!-- <img src="https://github.com/user-attachments/assets/06fc63bf-556a-4e90-b56d-05fdc5e0df08" width="100px" height="100px" />
-    <img src="https://github.com/user-attachments/assets/21299d69-e329-45d7-844d-a01e745b324c" width="100px" height="100px" />
-  
-  <img src="https://github.com/user-attachments/assets/3efaf0ca-3929-4d20-a277-06b66d98beab" width="100px" height="100px" />
-  <img src="https://github.com/user-attachments/assets/b85949f5-968c-41ff-a28a-78d7e726cebb" width="100px" height="100px" />
-  <img src="https://github.com/user-attachments/assets/fcc2d69c-3638-42d6-b5d3-0f463b7f46b1" width="100px" height="100px" />
-  <img src="https://github.com/user-attachments/assets/21299d69-e329-45d7-844d-a01e745b324c" width="100px" height="100px" />
-  <img src="https://github.com/user-attachments/assets/6414e873-3f31-41a2-9858-e350ca4be389" width="100px" height="100px" />
-  <img src="https://github.com/user-attachments/assets/caeee287-a93d-48c4-a845-334f253200e6" width="105px" height="105px" />
-<img src="https://github.com/user-attachments/assets/f9d75699-d3ef-476e-bf8f-44a3bdc6bda3" width="100px" height="100px" /> -->
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/6.png" width="105px" height="105px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/7.png" width="100px" height="100px" /></a>
-</a>
+    <img width="181" height="250" alt="Share Badge(1)" src="https://github.com/user-attachments/assets/f98d6e0f-622a-4692-8e64-73b83625a3eb" />
+    <img width="181" height="250" alt="Share Badge(2)" src="https://github.com/user-attachments/assets/3fd10f50-5a37-45f9-90eb-b6c776d879bc" />
+    <img width="181" height="250" alt="Share Badge(3)" src="https://github.com/user-attachments/assets/403e8205-9c77-470b-8ddd-e10fc2811234" />
+    <img width="181" height="250" alt="Share Badge(4)" src="https://github.com/user-attachments/assets/05a41e65-83b7-460f-8b94-714ae199db9a" />
+    <img width="181" height="250" alt="Share Badge(5)" src="https://github.com/user-attachments/assets/512eb0a3-daf8-4518-a4de-d77e7ba48af4" />
+    <img width="181" height="250" alt="Share Badge(6)" src="https://github.com/user-attachments/assets/0affae16-c44b-4b8c-ac48-da355e6ecfcc" />
+    <img width="181" height="250" alt="Share Badge(7)" src="https://github.com/user-attachments/assets/2826de3c-5812-45b5-92ef-20b61644c548" />
 </div>
 <br> <br>
 <h2 align="center">⚡ Stats ⚡</h2>
